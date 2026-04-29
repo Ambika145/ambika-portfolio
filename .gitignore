@@ -1,0 +1,36 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+application-local.properties
+application-prod.properties
+
+# Java / Maven
+target/
+build/
+*.class
+*.jar
+*.war
+HELP.md
+
+# Node
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+logs/
+*.log
